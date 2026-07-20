@@ -1,58 +1,67 @@
 # Abdullah Sohail — Portfolio
 
-Interactive personal portfolio for **Abdullah Sohail**, Senior Software Engineer (.NET Core · Microservices · SQL Server).
+Interactive developer portfolio showcasing my work as a Senior Software Engineer specializing in .NET Core, Microservices, SQL Server, and scalable backend systems. Built with a dark terminal-inspired aesthetic where every section decodes like machine output.
 
-**Theme:** *everything is data* — a dark, terminal-inspired site where text decodes like machine output and a live character field fills the void behind the page.
-
-🌐 **Live site:** https://final-portfolio-gamma-nine.vercel.app/
-
----
+**Live Demo:** https://final-portfolio-gamma-nine.vercel.app/
+**LinkedIn:** https://www.linkedin.com/in/abdullah-sohail-06002017b/
+**Email:** [abdullahsohail810@gmail.com](mailto:abdullahsohail810@gmail.com)
 
 ## Features
 
-- **Laptop boot hero** — scroll-driven GSAP sequence: lid opens, code types out, name forms
-- **Data field background** — interactive canvas of binary/hex glyphs (hover, hold, click shockwaves)
-- **Coding-style text reveal** — sections decode through machine characters as you scroll
-- **The Machine** — skills mapped to PC parts (CPU / RAM / SSD / NIC / GPU) that assemble on view
-- **Interactive terminal** — press `` ` `` or the `>_` button (`help`, `whoami`, `skills`, `projects`, `contact`, `goto`, `storm`)
-- **Extras** — section nav, scroll progress, 3D project-card tilt, click-to-copy email
+* 💻 Laptop boot hero with GSAP scroll-driven animation
+* 🌌 Interactive data-field background with binary and hexadecimal glyphs
+* 🔓 Coding-style text reveal effect as sections enter the viewport
+* 🖥️ “The Machine” skills section mapped to PC components
+* ⌨️ Built-in terminal commands: `help`, `whoami`, `skills`, `projects`, `contact`, `goto`, `storm`
+* 🧭 Sticky section navigation and scroll progress indicator
+* 🎴 3D project-card tilt interactions
+* 📋 Click-to-copy email functionality
+* ⚡ Lightweight static deployment on Vercel
 
-## Tech stack
+## Tech Stack
 
-| Layer | Tools |
-| --- | --- |
-| Markup / style | HTML5, CSS3 |
-| Animation | GSAP 3 + ScrollTrigger |
-| Canvas | Custom `DataField` particle engine |
-| Deploy | Vercel (static) |
+* HTML5
+* CSS3
+* JavaScript (Vanilla JS)
+* GSAP 3 + ScrollTrigger
+* Custom Canvas particle engine (`DataField`)
+* Vercel (static hosting)
 
-No framework, no bundler — open `index.html` or deploy the folder as a static site.
-
-## Project structure
+## Project Structure
 
 ```
 portfolio/
-├── index.html          # Single-page site
-├── css/style.css       # Theme + layout
+├── index.html          # Single-page application
+├── css/style.css       # Theme, layout, and styling
 ├── js/
-│   ├── datafield.js    # Interactive background
-│   ├── decode.js       # Text decode reveal
-│   ├── main.js         # Hero + machine (GSAP)
-│   └── interactions.js # Terminal, nav, tilt, etc.
+│   ├── datafield.js    # Interactive background engine
+│   ├── decode.js       # Text decoding reveal effect
+│   ├── main.js         # Hero animation and machine assembly
+│   └── interactions.js # Terminal, navigation, tilt, and UI interactions
 ├── vercel.json
 └── README.md
 ```
 
-## Local preview
+## Running Locally
 
-Open `index.html` in a browser, or serve the folder:
+```bash
+git clone https://github.com/your-username/portfolio.git
+cd portfolio
 
+# Open directly
+open index.html
+
+# Or serve locally
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000` in your browser.
 
 ## Contact
 
-- **Email:** abdullahsohail810@gmail.com  
-- **LinkedIn:** [abdullah-sohail-06002017b](https://www.linkedin.com/in/abdullah-sohail-06002017b/)  
-- **Location:** Karachi, Pakistan  
+* 📧 Email: [abdullahsohail810@gmail.com](mailto:abdullahsohail810@gmail.com)
+* 💼 LinkedIn: https://www.linkedin.com/in/abdullah-sohail-06002017b/
+* 📍 Location: Karachi, Pakistan
 
 ---
 
