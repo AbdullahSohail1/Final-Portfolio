@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdullah Sohail — Senior Software Engineer</title>
+  <meta name="description" content="Portfolio of Abdullah Sohail, Senior Software Engineer (.NET Core, Microservices, SQL Server)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- the living data stream — hover, hold and click it -->
+  <canvas id="datafield" aria-hidden="true"></canvas>
+
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="logo" href="#hero" aria-label="Home">&lt;/&gt;</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#about">about</a>
+      <a href="#experience">exp</a>
+      <a href="#skills">skills</a>
+      <a href="#projects">work</a>
+      <a href="#contact">contact</a>
+    </nav>
+    <span class="nav-note">// everything is data</span>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO — the laptop ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="laptop-scene">
+        <div class="laptop">
+          <div class="lid">
+            <div class="screen">
+              <div class="code-boot" aria-hidden="true">
+                <p class="code-line"><span class="code-dim">&gt;</span> boot portfolio.sys</p>
+                <p class="code-line">var engineer = new Engineer(<span class="code-str">"Abdullah Sohail"</span>);</p>
+                <p class="code-line">engineer.Stack.Add(<span class="code-str">".NET Core"</span>, <span class="code-str">"SQL Server"</span>, <span class="code-str">"RabbitMQ"</span>);</p>
+                <p class="code-line">engineer.Experience = TimeSpan.FromYears(<span class="code-str">4</span>);</p>
+                <p class="code-line">engineer.Run(); <span class="code-dim">// rendering identity...</span><span class="caret"></span></p>
+              </div>
+
+              <div class="mark" aria-hidden="true">
+                <span class="mark-bracket mark-left">&lt;</span>
+                <span class="mark-slash">/</span>
+                <span class="mark-bracket mark-right">&gt;</span>
+              </div>
+
+              <div class="screen-content">
+                <h1 class="name" data-name="ABDULLAH SOHAIL">ABDULLAH SOHAIL</h1>
+                <p class="hero-sub">SENIOR&nbsp;SOFTWARE&nbsp;ENGINEER</p>
+                <p class="hero-meta">.NET Core &middot; Microservices &middot; SQL Server &middot; Karachi, PK</p>
+              </div>
+
+              <div class="screen-off" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="base" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        <span>scroll</span>
+        <i></i>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <p class="section-label" data-assemble>// about</p>
+      <h2 class="section-heading" data-assemble data-points="700">
+        Everything you see began as raw data.
+      </h2>
+      <p class="body-copy" data-assemble>
+        I am a backend engineer who turns machine-level values into meaningful systems.
+        Currently a Senior Software Engineer at Pakistan Single Window, building the
+        Port Community System — a large-scale, clean-architecture microservices platform
+        on .NET 8, SQL Server, RabbitMQ, Redis and Ocelot.
+      </p>
+      <p class="body-copy" data-assemble>
+        Over 4+ years I have shipped fintech, ERP, CMS and trade-tech products —
+        designing databases from scratch, optimizing APIs, and leading modules from
+        requirement analysis to production.
+      </p>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-num" data-assemble>4+</span>
+          <span class="stat-label" data-assemble>years experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-assemble>.NET</span>
+          <span class="stat-label" data-assemble>core specialty</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-assemble>10+</span>
+          <span class="stat-label" data-assemble>products shipped</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <p class="section-label" data-assemble>// experience</p>
+      <h2 class="section-heading" data-assemble data-points="650">Decoded from the timeline.</h2>
+
+      <div class="timeline">
+
+        <article class="entry">
+          <p class="entry-date" data-assemble>May 2025 — Present</p>
+          <div class="entry-body">
+            <h3 class="entry-role" data-assemble>Senior Software Engineer</h3>
+            <p class="entry-company" data-assemble>Pakistan Single Window</p>
+            <ul class="entry-points">
+              <li data-assemble>Building the Port Community System — clean-architecture microservices on .NET 8, SQL Server, RabbitMQ, Redis and Ocelot.</li>
+              <li data-assemble>Delivered Delivery Order Extension, Bank Endorsement and Coreor Message modules with RabbitMQ messaging and Redis caching.</li>
+              <li data-assemble>Refactored and optimized Delivery Order APIs with efficient LINQ, batch processing and a collective Unit of Work.</li>
+              <li data-assemble>Integrated SignalR for real-time notifications on endorsements and API failures.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="entry">
+          <p class="entry-date" data-assemble>May 2024 — May 2025</p>
+          <div class="entry-body">
+            <h3 class="entry-role" data-assemble>Software Engineer (.NET)</h3>
+            <p class="entry-company" data-assemble>TPS Worldwide</p>
+            <ul class="entry-points">
+              <li data-assemble>Developed scalable RESTful APIs for the bill payments product on .NET Core 6.</li>
+              <li data-assemble>Optimized the ATM system backend — fixed LINQ queries, removed dead code, improved maintainability.</li>
+              <li data-assemble>Led the team for the RTM product and designed its database for scale and reliability.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="entry">
+          <p class="entry-date" data-assemble>Nov 2022 — Apr 2024</p>
+          <div class="entry-body">
+            <h3 class="entry-role" data-assemble>Backend Developer</h3>
+            <p class="entry-company" data-assemble>Optimfirst Pvt Ltd</p>
+            <ul class="entry-points">
+              <li data-assemble>Sole owner of the E-Rishta backend — .NET WebForms, ADO.NET and a SQL Server database built from scratch.</li>
+              <li data-assemble>Designed database architectures and .NET Core Web API backends for OptimEstate, OptimPrimary and OptimLaw.</li>
+              <li data-assemble>Led requirement analysis, architecture design and project planning for critical projects.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="entry">
+          <p class="entry-date" data-assemble>Feb 2022 — Nov 2022</p>
+          <div class="entry-body">
+            <h3 class="entry-role" data-assemble>Associate Software Engineer</h3>
+            <p class="entry-company" data-assemble>E-Creatorz Pvt Ltd</p>
+            <ul class="entry-points">
+              <li data-assemble>Built Edusmartz (CMS) and Ebizsmartz (ERP) used by Sir Syed University, UIT and IOBM.</li>
+              <li data-assemble>Developed workforce management and finance modules; complex SQL with pivots, cursors, XML and JSON.</li>
+              <li data-assemble>Created APIs on ASP.NET Core 5 with EF Core, plus custom reports in Tailwind and Angular.js.</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ THE MACHINE — pc parts assemble on scroll ============ -->
+    <section class="machine" id="machine">
+      <div class="machine-inner">
+        <p class="section-label m-label">// the machine</p>
+        <h2 class="section-heading m-heading">One engineer, assembled from parts.</h2>
+
+        <div class="board-wrap">
+          <div class="board" aria-hidden="true">
+            <div class="part cpu"><span class="part-name">CPU</span></div>
+            <div class="part ram ram1"></div>
+            <div class="part ram ram2"></div>
+            <div class="part ssd"><span class="part-name">SSD</span></div>
+            <div class="part nic"><span class="part-name">NIC</span></div>
+            <div class="part gpu"><span class="part-name">GPU</span><i class="gpu-fan"></i></div>
+          </div>
+
+          <div class="part-label lbl-cpu">
+            <b>CPU — Backend</b>
+            <ul>
+              <li>.NET Core</li>
+              <li>Web API</li>
+              <li>EF Core</li>
+              <li>LINQ</li>
+            </ul>
+          </div>
+          <div class="part-label lbl-ram">
+            <b>RAM — Caching</b>
+            <ul>
+              <li>Redis</li>
+              <li>In-memory performance</li>
+            </ul>
+          </div>
+          <div class="part-label lbl-ssd">
+            <b>SSD — Storage</b>
+            <ul>
+              <li>SQL Server</li>
+              <li>Oracle</li>
+              <li>PostgreSQL</li>
+              <li>MongoDB</li>
+            </ul>
+          </div>
+          <div class="part-label lbl-nic">
+            <b>NIC — Messaging</b>
+            <ul>
+              <li>RabbitMQ</li>
+              <li>Ocelot</li>
+              <li>SignalR</li>
+            </ul>
+          </div>
+          <div class="part-label lbl-gpu">
+            <b>GPU — Frontend</b>
+            <ul>
+              <li>JavaScript</li>
+              <li>jQuery</li>
+              <li>Tailwind CSS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <p class="section-label" data-assemble>// skills</p>
+      <h2 class="section-heading" data-assemble data-points="650">The instruction set.</h2>
+
+      <div class="skill-groups">
+        <div class="skill-group">
+          <h3 class="skill-title" data-assemble>Backend</h3>
+          <div class="badges">
+            <span class="badge" data-assemble>.NET Core</span>
+            <span class="badge" data-assemble>ASP.NET MVC</span>
+            <span class="badge" data-assemble>Web API</span>
+            <span class="badge" data-assemble>EF Core</span>
+            <span class="badge" data-assemble>LINQ</span>
+            <span class="badge" data-assemble>ADO.NET</span>
+            <span class="badge" data-assemble>WebForms</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-title" data-assemble>Architecture</h3>
+          <div class="badges">
+            <span class="badge" data-assemble>Microservices</span>
+            <span class="badge" data-assemble>Clean Architecture</span>
+            <span class="badge" data-assemble>RabbitMQ</span>
+            <span class="badge" data-assemble>Redis</span>
+            <span class="badge" data-assemble>Ocelot</span>
+            <span class="badge" data-assemble>SignalR</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-title" data-assemble>Databases</h3>
+          <div class="badges">
+            <span class="badge" data-assemble>SQL Server</span>
+            <span class="badge" data-assemble>Oracle</span>
+            <span class="badge" data-assemble>PostgreSQL</span>
+            <span class="badge" data-assemble>MySQL</span>
+            <span class="badge" data-assemble>MariaDB</span>
+            <span class="badge" data-assemble>MongoDB</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-title" data-assemble>Frontend</h3>
+          <div class="badges">
+            <span class="badge" data-assemble>JavaScript</span>
+            <span class="badge" data-assemble>jQuery</span>
+            <span class="badge" data-assemble>Tailwind CSS</span>
+            <span class="badge" data-assemble>HTML / CSS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <p class="section-label" data-assemble>// projects</p>
+      <h2 class="section-heading" data-assemble data-points="650">Compiled work.</h2>
+
+      <div class="projects">
+        <article class="project">
+          <h3 class="project-name" data-assemble>Port Community System</h3>
+          <p class="project-desc" data-assemble>Large-scale trade-tech microservices platform for Pakistan Single Window. .NET 8, RabbitMQ, Redis, Ocelot, SQL Server.</p>
+          <p class="project-tags" data-assemble>.NET 8 · Microservices · RabbitMQ</p>
+        </article>
+        <article class="project">
+          <h3 class="project-name" data-assemble>Bill Payments &amp; RTM</h3>
+          <p class="project-desc" data-assemble>Fintech APIs for bundles and inquiries at TPS Worldwide, plus database design for the real-time management product.</p>
+          <p class="project-tags" data-assemble>.NET Core 6 · Fintech · SQL Server</p>
+        </article>
+        <article class="project">
+          <h3 class="project-name" data-assemble>E-Rishta</h3>
+          <p class="project-desc" data-assemble>Matchmaking product built end-to-end — backend, database from scratch, and frontend interactions.</p>
+          <p class="project-tags" data-assemble>WebForms · ADO.NET · jQuery</p>
+        </article>
+        <article class="project">
+          <h3 class="project-name" data-assemble>Edusmartz &amp; Ebizsmartz</h3>
+          <p class="project-desc" data-assemble>SaaS CMS and ERP for universities — student, admission, faculty and parent portals with finance and workforce modules.</p>
+          <p class="project-tags" data-assemble>ASP.NET Core 5 · EF Core · Angular.js</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <p class="section-label" data-assemble>// education</p>
+      <h2 class="section-heading" data-assemble data-points="650">Source of knowledge.</h2>
+
+      <div class="edu-list">
+        <div class="edu">
+          <p class="edu-year" data-assemble>2023</p>
+          <div>
+            <h3 class="edu-degree" data-assemble>BS Computer Science</h3>
+            <p class="edu-school" data-assemble>DCS — UBIT, University of Karachi</p>
+          </div>
+        </div>
+        <div class="edu">
+          <p class="edu-year" data-assemble>2019</p>
+          <div>
+            <h3 class="edu-degree" data-assemble>Intermediate in Computer Science</h3>
+            <p class="edu-school" data-assemble>Govt. National College</p>
+          </div>
+        </div>
+        <div class="edu">
+          <p class="edu-year" data-assemble>2016</p>
+          <div>
+            <h3 class="edu-degree" data-assemble>Matriculation in Science</h3>
+            <p class="edu-school" data-assemble>Adamjee Grammar School</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="certs" data-assemble>
+        Certificates — Software Engineering (Java) · HackerRank SQL Intermediate ·
+        WordPress · SEO · Graphics Designing · Freelancing
+      </p>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <p class="section-label" data-assemble>// contact</p>
+      <h2 class="section-heading" data-assemble data-points="700">Let's build from data.</h2>
+      <div class="contact-list">
+        <a class="contact-item" href="mailto:abdullahsohail810@gmail.com" data-assemble>abdullahsohail810@gmail.com</a>
+        <a class="contact-item" href="tel:+923342937492" data-assemble>+92 334 2937492</a>
+        <a class="contact-item" href="https://www.linkedin.com/in/abdullah-sohail-06002017b/" target="_blank" rel="noopener" data-assemble>linkedin.com/in/abdullah-sohail-06002017b</a>
+        <p class="contact-item" data-assemble>Karachi, Pakistan</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p data-assemble>© 2026 Abdullah Sohail — rendered from 0s and 1s</p>
+      <p class="footer-hint">press <kbd>`</kbd> for the terminal · click the void</p>
+    </footer>
+
+  </main>
+
+  <!-- ============ INTERACTIVE TERMINAL ============ -->
+  <button class="term-toggle" aria-label="Open terminal" title="Open terminal ( ` )">
+    <span>&gt;_</span>
+  </button>
+
+  <div class="terminal" role="dialog" aria-label="Interactive terminal">
+    <div class="term-head">
+      <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="term-title">visitor@portfolio: ~</span>
+      <button class="term-close" aria-label="Close terminal">×</button>
+    </div>
+    <div class="term-body">
+      <div class="term-line term-welcome">portfolio.sys v2.0 — type 'help' to explore</div>
+      <div class="term-prompt-row">
+        <span class="term-ps1">visitor@portfolio:~$</span>
+        <input class="term-input" type="text" spellcheck="false" autocomplete="off" aria-label="Terminal command" />
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/datafield.js"></script>
+  <script src="js/decode.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/interactions.js"></script>
+</body>
+</html>
