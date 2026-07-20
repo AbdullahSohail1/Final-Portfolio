@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="</>">
+  <rect width="64" height="64" rx="12" fill="#060606"/>
+  <text
+    x="32"
+    y="42"
+    text-anchor="middle"
+    font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace"
+    font-size="28"
+    font-weight="800"
+    fill="#ffd60a"
+  >&lt;/&gt;</text>
+</svg>
