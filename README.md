@@ -7,8 +7,6 @@ Interactive developer portfolio showcasing my work as a Senior Software Engineer
 [![JavaScript](https://img.shields.io/badge/JavaScript-5-green)]()
 [![Cursor](https://img.shields.io/badge/Cursor-claude_fable_5-orange)]()
 
-**LinkedIn:** https://www.linkedin.com/in/abdullah-sohail-06002017b/
-**Email:** [abdullahsohail810@gmail.com](mailto:abdullahsohail810@gmail.com)
 
 ## Features
 
