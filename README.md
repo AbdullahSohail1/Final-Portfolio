@@ -3,7 +3,7 @@
 Interactive developer portfolio showcasing my work as a Senior Software Engineer specializing in .NET Core, Microservices, SQL Server, and scalable backend systems. Built with a dark terminal-inspired aesthetic where every section decodes like machine output.
 
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-blue)](https://final-portfolio-gamma-nine.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-blue)](https://abdullahsohail.vercel.app/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-5-green)]()
 [![Cursor](https://img.shields.io/badge/Cursor-claude_fable_5-orange)]()
 
